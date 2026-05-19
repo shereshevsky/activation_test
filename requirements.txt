@@ -1,0 +1,10 @@
+torch
+transformers>=4.45
+accelerate
+safetensors
+httpx
+orjson
+pyyaml
+numpy
+pyarrow
+huggingface_hub
